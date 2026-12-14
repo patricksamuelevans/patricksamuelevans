@@ -1,8 +1,11 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:1d4ed8&height=175&section=header&text=Patrick%20Samuel%20Evans&fontSize=38&fontColor=f8fafc&fontAlignY=38&desc=AI%20%26%20Full-Stack%20Software%20Engineer&descAlignY=62&descSize=16" width="100%" alt="Patrick Samuel Evans Banner" />
+  <img src="./assets/banner.webp" width="100%" alt="Patrick Samuel Evans Banner" />
 </div>
 
+<h1 align="center">Patrick Samuel Evans</h1>
+
 <p align="center">
+  <strong>AI &amp; Full-Stack Software Engineer</strong><br />
   Building <strong>Legal AI systems</strong>, <strong>NLP &amp; retrieval pipelines</strong>, and <strong>production full-stack platforms</strong>.<br />
   Computer Science @ <strong>Universitas Indonesia</strong> · Researcher @ <strong>Lab Lexin</strong>
 </p>
