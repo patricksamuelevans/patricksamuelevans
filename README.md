@@ -2,7 +2,7 @@
   <img src="./assets/banner.webp" width="100%" alt="Patrick Samuel Evans Banner" />
 </div>
 
-<h1 align="center">Patrick Samuel Evans</h1>
+<h1 align="center">Patrick Samuel Evans Simanjuntak</h1>
 
 <p align="center">
   <strong>AI &amp; Full-Stack Software Engineer</strong><br />
