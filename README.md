@@ -39,11 +39,11 @@
 
 ### Open Source & Public Repositories
 
-| Project | Contribution / Focus | Link |
+| Project | Contribution / Focus | Repository |
 | :--- | :--- | :--- |
-| **`ggml-org/llama.cpp`** | Open-source contributor: fixed Qwen3-ASR transcription context placement | [`PR #33135`](https://github.com/ggml-org/llama.cpp/pull/33135) |
-| **`handy-computer/transcribe.cpp`** | Open-source contributor: added `nemotron-labs-unified-asr-0.6b` Parakeet variant & streaming fixes | [`PR #286`](https://github.com/handy-computer/transcribe.cpp/pull/286) |
-| **`cjpais/Handy`** | Open-source contributor: OpenRouter structured output parameter enforcement | [`PR #2586`](https://github.com/cjpais/Handy/pull/2586) |
+| **`llama.cpp`** | Open-source contributor: LLM inference in C/C++ | [`ggml-org/llama.cpp`](https://github.com/ggml-org/llama.cpp) |
+| **`transcribe.cpp`** | Open-source contributor: `ggml` speech-to-text inference | [`handy-computer/transcribe.cpp`](https://github.com/handy-computer/transcribe.cpp) |
+| **`Handy`** | Open-source contributor: offline, extensible speech-to-text application | [`cjpais/Handy`](https://github.com/cjpais/Handy) |
 | **Legal Judgement Prediction** | Undergraduate thesis codebase (Charges Prediction, Sentence Regression, Statute Retrieval) | [`lab-lexin/legal-judgement-prediction-colloquial`](https://github.com/lab-lexin/legal-judgement-prediction-colloquial) |
 | **Klaussa Web** | Next.js / TypeScript / Prisma web application | [`klaussaindonesia/lambda`](https://github.com/klaussaindonesia/lambda) |
 
