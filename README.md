@@ -5,8 +5,7 @@
 <p align="center">
   Building <strong>Legal AI systems</strong>, <strong>NLP &amp; retrieval pipelines</strong>, and <strong>production full-stack platforms</strong>.<br />
   Computer Science @ <strong>Universitas Indonesia</strong> · Researcher @ <strong>Lab Lexin</strong>
-</p>
-
+</p>\n
 <p align="center">
   <a href="https://www.klaussa.com">
     <img src="https://img.shields.io/badge/Klaussa-Legal_AI-0f172a?style=for-the-badge&logo=scale&logoColor=white" alt="Klaussa" />
@@ -23,13 +22,13 @@
 
 ### What I Build
 
-#### ⚖️ [Klaussa](https://www.klaussa.com) — Legal AI Platform
+#### ⚖️ [Klaussa](https://www.klaussa.com): Legal AI Platform
 *Engineering core AI, retrieval, and full-stack systems for Indonesian legal workflows ([`@klaussaindonesia`](https://github.com/klaussaindonesia)).*
 - **Legal AI Agents & Document Workflows**: Document review, contract & legal opinion drafting, and citation-grounded legal research assistants.
 - **Retrieval & Extraction Infrastructure**: Multi-tier web/PDF ingestion, regulation search, and domain-tuned retrieval pipelines powering production legal tools.
 - **Full-Stack & Infra**: FastAPI AI backends, Next.js / TypeScript web apps, evaluation suites, and containerized services.
 
-#### 🧠 Legal NLP & Judgement Prediction — [Lab Lexin (Fasilkom UI)](https://github.com/lab-lexin)
+#### 🧠 Legal NLP & Judgement Prediction: [Lab Lexin (Fasilkom UI)](https://github.com/lab-lexin)
 *Undergraduate research on Indonesian Legal Judgement Prediction over colloquial case descriptions ([`lab-lexin/legal-judgement-prediction-colloquial`](https://github.com/lab-lexin/legal-judgement-prediction-colloquial)).*
 - **Statute Retrieval & Case Structuring**: Extracting case facts, IRAC analyses, and statutory references from Indonesian court decisions with dense vector retrieval.
 - **Charges Prediction & Legal Argument Generation**: Predicting applicable criminal charges and generating supporting legal reasoning from colloquial fact narratives.
@@ -41,9 +40,9 @@
 
 | Project | Contribution / Focus | Link |
 | :--- | :--- | :--- |
-| **`ggml-org/llama.cpp`** | Open-source contributor — fixed Qwen3-ASR transcription context placement | [`PR #33135`](https://github.com/ggml-org/llama.cpp/pull/33135) |
-| **`handy-computer/transcribe.cpp`** | Open-source contributor — added `nemotron-labs-unified-asr-0.6b` Parakeet variant & streaming fixes | [`PR #286`](https://github.com/handy-computer/transcribe.cpp/pull/286) |
-| **`cjpais/Handy`** | Open-source contributor — OpenRouter structured output parameter enforcement | [`PR #2586`](https://github.com/cjpais/Handy/pull/2586) |
+| **`ggml-org/llama.cpp`** | Open-source contributor: fixed Qwen3-ASR transcription context placement | [`PR #33135`](https://github.com/ggml-org/llama.cpp/pull/33135) |
+| **`handy-computer/transcribe.cpp`** | Open-source contributor: added `nemotron-labs-unified-asr-0.6b` Parakeet variant & streaming fixes | [`PR #286`](https://github.com/handy-computer/transcribe.cpp/pull/286) |
+| **`cjpais/Handy`** | Open-source contributor: OpenRouter structured output parameter enforcement | [`PR #2586`](https://github.com/cjpais/Handy/pull/2586) |
 | **Legal Judgement Prediction** | Undergraduate thesis codebase (Charges Prediction, Sentence Regression, Statute Retrieval) | [`lab-lexin/legal-judgement-prediction-colloquial`](https://github.com/lab-lexin/legal-judgement-prediction-colloquial) |
 | **Klaussa Web** | Next.js / TypeScript / Prisma web application | [`klaussaindonesia/lambda`](https://github.com/klaussaindonesia/lambda) |
 
