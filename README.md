@@ -5,7 +5,8 @@
 <p align="center">
   Building <strong>Legal AI systems</strong>, <strong>NLP &amp; retrieval pipelines</strong>, and <strong>production full-stack platforms</strong>.<br />
   Computer Science @ <strong>Universitas Indonesia</strong> · Researcher @ <strong>Lab Lexin</strong>
-</p>\n
+</p>
+
 <p align="center">
   <a href="https://www.klaussa.com">
     <img src="https://img.shields.io/badge/Klaussa-Legal_AI-0f172a?style=for-the-badge&logo=scale&logoColor=white" alt="Klaussa" />
