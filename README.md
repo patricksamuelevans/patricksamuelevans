@@ -3,66 +3,71 @@
 </div>
 
 <p align="center">
-  Building <strong>grounded AI / RAG systems</strong>, <strong>information retrieval engines</strong>, and <strong>production full-stack web apps</strong>.<br />
-  Computer Science @ <strong>Universitas Indonesia</strong> (Fasilkom UI)
+  Building <strong>Legal AI systems</strong>, <strong>neurosymbolic NLP pipelines</strong>, and <strong>production full-stack platforms</strong>.<br />
+  Computer Science @ <strong>Universitas Indonesia</strong> · Researcher @ <strong>Lab Lexin</strong>
 </p>
 
 <p align="center">
+  <a href="https://www.klaussa.com">
+    <img src="https://img.shields.io/badge/Klaussa-Legal_AI-0f172a?style=for-the-badge&logo=scale&logoColor=white" alt="Klaussa" />
+  </a>
+  <a href="https://github.com/lab-lexin">
+    <img src="https://img.shields.io/badge/Lab_Lexin-Fasilkom_UI-1e293b?style=for-the-badge&logo=github&logoColor=white" alt="Lab Lexin" />
+  </a>
   <a href="mailto:patricksamuel2107@gmail.com">
     <img src="https://img.shields.io/badge/Email-patricksamuel2107%40gmail.com-1d4ed8?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/patricksamuelevans?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-Explore%20Work-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
   </a>
 </p>
 
 ---
 
-### Featured Projects
+### What I Build
 
-| Project | What it does | Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **[placidway-chatbot](https://github.com/patricksamuelevans/placidway-chatbot)** | Grounded RAG chatbot with page-level citations, price verification, and prompt-injection tests | `Python` `RAG` `LLM` | [Live Demo](https://placidway.patricksamuel.ninja) |
-| **[steam-game-recommender](https://github.com/patricksamuelevans/steam-game-recommender)** | AI Steam game discovery UI with BM25 + CLIP hybrid search and SSE streaming RAG chat | `Next.js 16` `React 19` `TypeScript` `Tailwind CSS 4` | [Live Demo](https://steam-game-recommender-lemon.vercel.app) |
-| **[ecommerce-pemfung](https://github.com/patricksamuelevans/ecommerce-pemfung)** | Full-stack e-commerce platform applying `fp-ts`, Railway Oriented Programming, ADTs & event sourcing | `Next.js 16` `TypeScript` `fp-ts` `MongoDB` | [Live Demo](https://ecommerce-pemfung.vercel.app) |
-| **[tbi-tp2](https://github.com/patricksamuelevans/tbi-tp2)** | Search engine from scratch in Python stdlib (BSBI/SPIMI, Elias-Gamma compression, BM25, WAND, LSI) | `Python` `Information Retrieval` | [Source](https://github.com/patricksamuelevans/tbi-tp2) |
-| **[assignment-2-aaw](https://github.com/patricksamuelevans/assignment-2-aaw)** | Event-driven real-time social live feed with async message brokering & WebSocket streaming | `FastAPI` `RabbitMQ` `PostgreSQL` `Next.js` `Docker` | [Source](https://github.com/patricksamuelevans/assignment-2-aaw) |
-| **[aaw-assignment-4](https://github.com/patricksamuelevans/aaw-assignment-4)** | Microservices platform (Catalog, Order, Notification) with RabbitMQ, WebSockets & K8s manifests | `TypeScript` `Vue.js` `RabbitMQ` `Docker` `Kubernetes` | [Source](https://github.com/patricksamuelevans/aaw-assignment-4) |
-| **[legal-judgement-prediction-colloquial](https://github.com/lab-lexin/legal-judgement-prediction-colloquial)** | Undergraduate thesis research at Lab Lexin (Fasilkom UI) on Indonesian legal judgement prediction | `Python` `NLP` `Legal AI` | [Repo](https://github.com/lab-lexin/legal-judgement-prediction-colloquial) |
+#### ⚖️ [Klaussa](https://www.klaussa.com) — Legal AI Platform
+*Engineering core AI, retrieval, and full-stack systems for Indonesian legal workflows ([`@klaussaindonesia`](https://github.com/klaussaindonesia)).*
+- **Legal AI Agents & Document Workflows**: Document review, contract & legal opinion drafting, and citation-grounded legal research assistants.
+- **Retrieval & Extraction Infrastructure**: Multi-tier web/PDF ingestion, regulation search, and domain-tuned retrieval pipelines powering production legal tools.
+- **Full-Stack & Infra**: FastAPI AI backends, Next.js / TypeScript web apps, evaluation suites, and containerized services.
+
+#### 🧠 Legal AI & Neurosymbolic Research — [Lab Lexin (Fasilkom UI)](https://github.com/lab-lexin)
+*Researching trustworthy, verifiable legal reasoning over Indonesian statutes and court decisions.*
+- **Judicial Reasoning to Symbolic Representation (NL → SPO)**: Translating Indonesian court decisions into structured Subject-Predicate-Object (SPO) trees using staged LLM workflows, supervised fine-tuning (SFT), and reconstruction-based verification.
+- **Neurosymbolic Statutory Conflict Detection**: Parsing and slotting Indonesian legislation to detect regulatory conflicts symbolically, building on Graph Neural Network rerank-then-expand methods ([`lab-lexin/LACD-public`](https://github.com/lab-lexin/LACD-public)).
+- **Legal Judgement Prediction** ([`lab-lexin/legal-judgement-prediction-colloquial`](https://github.com/lab-lexin/legal-judgement-prediction-colloquial)): Multi-task legal NLP for charge prediction, sentence-term regression, and statute retrieval.
+
+---
+
+### Public Repositories & OSS Focus
+
+| Focus | Link | Notes |
+| :--- | :--- | :--- |
+| **Legal Judgement Prediction** | [`lab-lexin/legal-judgement-prediction-colloquial`](https://github.com/lab-lexin/legal-judgement-prediction-colloquial) | Undergraduate thesis codebase — charges prediction, sentence regression & statute retrieval |
+| **Legal Article Conflict Detection** | [`lab-lexin/LACD-public`](https://github.com/lab-lexin/LACD-public) | GReX-based legal article conflict detection research baseline |
+| **Klaussa Web** | [`klaussaindonesia/lambda`](https://github.com/klaussaindonesia/lambda) | Next.js / TypeScript / Prisma web application |
+| **Local Inference & Speech-to-Text** | [`llama.cpp`](https://github.com/patricksamuelevans/llama.cpp) · [`transcribe.cpp`](https://github.com/patricksamuelevans/transcribe.cpp) · [`Handy`](https://github.com/patricksamuelevans/Handy) | Forks & experimentation with offline LLM / ggml inference tooling |
 
 ---
 
 ### Tech Stack
 
-**Languages**
+**AI, NLP & Neurosymbolic**
+
+![LLM & RAG](https://img.shields.io/badge/LLMs_%26_RAG-0f172a?style=flat-square&logo=openai&logoColor=white)
+![Fine-Tuning & Eval](https://img.shields.io/badge/SFT_%26_Eval_Pipelines-1e293b?style=flat-square)
+![Neurosymbolic](https://img.shields.io/badge/Neurosymbolic_%26_SPO-334155?style=flat-square)
+![Information Retrieval](https://img.shields.io/badge/Dense_%26_Lexical_Retrieval-475569?style=flat-square)
+
+**Backend, Full-Stack & Infrastructure**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-
-**AI, Search & Data**
-
-![RAG & LLMs](https://img.shields.io/badge/RAG_%26_LLMs-0f172a?style=flat-square&logo=openai&logoColor=white)
-![Information Retrieval](https://img.shields.io/badge/BM25_%26_Search-1e293b?style=flat-square)
-![RDFLib & SPARQL](https://img.shields.io/badge/Knowledge_Graphs_(RDF%2FSPARQL)-334155?style=flat-square)
-
-**Backend & Infrastructure**
-
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-
-**Frontend**
-
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 
 ---
 
