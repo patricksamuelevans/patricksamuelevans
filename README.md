@@ -3,7 +3,7 @@
 </div>
 
 <p align="center">
-  Building <strong>Legal AI systems</strong>, <strong>neurosymbolic NLP pipelines</strong>, and <strong>production full-stack platforms</strong>.<br />
+  Building <strong>Legal AI systems</strong>, <strong>NLP &amp; retrieval pipelines</strong>, and <strong>production full-stack platforms</strong>.<br />
   Computer Science @ <strong>Universitas Indonesia</strong> · Researcher @ <strong>Lab Lexin</strong>
 </p>
 
@@ -29,32 +29,33 @@
 - **Retrieval & Extraction Infrastructure**: Multi-tier web/PDF ingestion, regulation search, and domain-tuned retrieval pipelines powering production legal tools.
 - **Full-Stack & Infra**: FastAPI AI backends, Next.js / TypeScript web apps, evaluation suites, and containerized services.
 
-#### 🧠 Legal AI & Neurosymbolic Research — [Lab Lexin (Fasilkom UI)](https://github.com/lab-lexin)
-*Researching trustworthy, verifiable legal reasoning over Indonesian statutes and court decisions.*
-- **Judicial Reasoning to Symbolic Representation (NL → SPO)**: Translating Indonesian court decisions into structured Subject-Predicate-Object (SPO) trees using staged LLM workflows, supervised fine-tuning (SFT), and reconstruction-based verification.
-- **Neurosymbolic Statutory Conflict Detection**: Parsing and slotting Indonesian legislation to detect regulatory conflicts symbolically, building on Graph Neural Network rerank-then-expand methods ([`lab-lexin/LACD-public`](https://github.com/lab-lexin/LACD-public)).
-- **Legal Judgement Prediction** ([`lab-lexin/legal-judgement-prediction-colloquial`](https://github.com/lab-lexin/legal-judgement-prediction-colloquial)): Multi-task legal NLP for charge prediction, sentence-term regression, and statute retrieval.
+#### 🧠 Legal NLP & Judgement Prediction — [Lab Lexin (Fasilkom UI)](https://github.com/lab-lexin)
+*Undergraduate research on Indonesian Legal Judgement Prediction over colloquial case descriptions ([`lab-lexin/legal-judgement-prediction-colloquial`](https://github.com/lab-lexin/legal-judgement-prediction-colloquial)).*
+- **Statute Retrieval & Case Structuring**: Extracting case facts, IRAC analyses, and statutory references from Indonesian court decisions with dense vector retrieval.
+- **Charges Prediction & Legal Argument Generation**: Predicting applicable criminal charges and generating supporting legal reasoning from colloquial fact narratives.
+- **Sentence-Term Regression**: Fine-tuning Indonesian legal language models (`IndoBERT`, `IndoLegalBERT`) for prison sentence duration prediction.
 
 ---
 
-### Public Repositories & OSS Focus
+### Open Source & Public Repositories
 
-| Focus | Link | Notes |
+| Project | Contribution / Focus | Link |
 | :--- | :--- | :--- |
-| **Legal Judgement Prediction** | [`lab-lexin/legal-judgement-prediction-colloquial`](https://github.com/lab-lexin/legal-judgement-prediction-colloquial) | Undergraduate thesis codebase — charges prediction, sentence regression & statute retrieval |
-| **Legal Article Conflict Detection** | [`lab-lexin/LACD-public`](https://github.com/lab-lexin/LACD-public) | GReX-based legal article conflict detection research baseline |
-| **Klaussa Web** | [`klaussaindonesia/lambda`](https://github.com/klaussaindonesia/lambda) | Next.js / TypeScript / Prisma web application |
-| **Local Inference & Speech-to-Text** | [`llama.cpp`](https://github.com/patricksamuelevans/llama.cpp) · [`transcribe.cpp`](https://github.com/patricksamuelevans/transcribe.cpp) · [`Handy`](https://github.com/patricksamuelevans/Handy) | Forks & experimentation with offline LLM / ggml inference tooling |
+| **`ggml-org/llama.cpp`** | Open-source contributor — fixed Qwen3-ASR transcription context placement | [`PR #33135`](https://github.com/ggml-org/llama.cpp/pull/33135) |
+| **`handy-computer/transcribe.cpp`** | Open-source contributor — added `nemotron-labs-unified-asr-0.6b` Parakeet variant & streaming fixes | [`PR #286`](https://github.com/handy-computer/transcribe.cpp/pull/286) |
+| **`cjpais/Handy`** | Open-source contributor — OpenRouter structured output parameter enforcement | [`PR #2586`](https://github.com/cjpais/Handy/pull/2586) |
+| **Legal Judgement Prediction** | Undergraduate thesis codebase (Charges Prediction, Sentence Regression, Statute Retrieval) | [`lab-lexin/legal-judgement-prediction-colloquial`](https://github.com/lab-lexin/legal-judgement-prediction-colloquial) |
+| **Klaussa Web** | Next.js / TypeScript / Prisma web application | [`klaussaindonesia/lambda`](https://github.com/klaussaindonesia/lambda) |
 
 ---
 
 ### Tech Stack
 
-**AI, NLP & Neurosymbolic**
+**AI, NLP & Retrieval**
 
 ![LLM & RAG](https://img.shields.io/badge/LLMs_%26_RAG-0f172a?style=flat-square&logo=openai&logoColor=white)
-![Fine-Tuning & Eval](https://img.shields.io/badge/SFT_%26_Eval_Pipelines-1e293b?style=flat-square)
-![Neurosymbolic](https://img.shields.io/badge/Neurosymbolic_%26_SPO-334155?style=flat-square)
+![Fine-Tuning & Eval](https://img.shields.io/badge/Fine--Tuning_%26_Eval-1e293b?style=flat-square)
+![Legal NLP](https://img.shields.io/badge/Legal_NLP_(IndoBERT)-334155?style=flat-square)
 ![Information Retrieval](https://img.shields.io/badge/Dense_%26_Lexical_Retrieval-475569?style=flat-square)
 
 **Backend, Full-Stack & Infrastructure**
