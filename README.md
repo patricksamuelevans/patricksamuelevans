@@ -24,7 +24,7 @@
 ### What I Build
 
 #### ⚖️ [Klaussa](https://www.klaussa.com): Legal AI Platform
-*Engineering core AI, retrieval, and full-stack systems for Indonesian legal workflows ([`@klaussaindonesia`](https://github.com/klaussaindonesia)).*
+*Engineering core AI, retrieval, and full-stack systems for Indonesian legal workflows.*
 - **Legal AI Agents & Document Workflows**: Document review, contract & legal opinion drafting, and citation-grounded legal research assistants.
 - **Retrieval & Extraction Infrastructure**: Multi-tier web/PDF ingestion, regulation search, and domain-tuned retrieval pipelines powering production legal tools.
 - **Full-Stack & Infra**: FastAPI AI backends, Next.js / TypeScript web apps, evaluation suites, and containerized services.
@@ -45,7 +45,6 @@
 | **`transcribe.cpp`** | Open-source contributor: `ggml` speech-to-text inference | [`handy-computer/transcribe.cpp`](https://github.com/handy-computer/transcribe.cpp) |
 | **`Handy`** | Open-source contributor: offline, extensible speech-to-text application | [`cjpais/Handy`](https://github.com/cjpais/Handy) |
 | **Legal Judgement Prediction** | Undergraduate thesis codebase (Charges Prediction, Sentence Regression, Statute Retrieval) | [`lab-lexin/legal-judgement-prediction-colloquial`](https://github.com/lab-lexin/legal-judgement-prediction-colloquial) |
-| **Klaussa Web** | Next.js / TypeScript / Prisma web application | [`klaussaindonesia/lambda`](https://github.com/klaussaindonesia/lambda) |
 
 ---
 
